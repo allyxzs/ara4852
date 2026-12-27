@@ -1,0 +1,33 @@
+{
+ "n": 4852,
+ "name": "Uniforms & Workwear Chronicler",
+ "function": "uniforms & workwear chronicler with timeline, milestones, notes and retrospective",
+ "palette": "#a4f0c0",
+ "layout": "fitting",
+ "port": 48520,
+ "defaults": [
+  24.0,
+  6.0,
+  3.0,
+  6.0
+ ],
+ "result": [
+  18.0,
+  3.0,
+  24.0,
+  25.0
+ ],
+ "inputs": [
+  "Memories to record (uniforms and workwear sets)",
+  "Already recorded",
+  "Recorded per week",
+  "Weeks of the retrospective"
+ ],
+ "outputs": [
+  "Still to record",
+  "Needed per week",
+  "Projected recorded",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M42 20 h36 l16 24 -14 10 v48 H40 V54 L26 44 Z\" fill=\"none\" stroke=\"#a4f0c0\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M40 76 h40 M50 90 h8 M64 90 h8\" stroke=\"#a4f0c0\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>"
+}
