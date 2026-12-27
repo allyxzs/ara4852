@@ -1,0 +1,10 @@
+name: ara4852
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Uniforms & Workwear Chronicler — uniforms & workwear chronicler with timeline, milestones, notes and retrospective (ARA 4852, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4852:
+    main: src/main.cr
